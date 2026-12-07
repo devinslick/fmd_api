@@ -36,6 +36,6 @@ These errors will be addressed in Phase 2 (Core Module Typing). Priority order:
 3. Add type parameters to generic types
 
 ## Configuration
-- Python version: 3.9
+- Python version: 3.10
 - Strict mode: enabled
 - Tests excluded: yes (ignore_errors = true)
